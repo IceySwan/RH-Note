@@ -28,7 +28,7 @@
 \usepackage{array}
 %\usepackage{extarrows}
 \newcommand{\ccr}[1]{\makecell{{\color{#1}\rule{1cm}{1cm}}}}
-\renewcommand{\theequation}{\thesection.\arabic{equation}} % 修改 equation 计数方式
+\numberwithin{equation}{section} % 公式编号按 section 重置，并显示为 section.equation
 % 数学常数与微分符号 (直立体)
 \newcommand{\rme}{\mathrm{e}}
 \newcommand{\rmi}{\mathrm{i}}
@@ -47,27 +47,28 @@
 \colorlet{coverlinecolor}{customcolor}
 \usepackage{cprotect}
 \usepackage{ccicons}
+\usepackage{braket}
 \addbibresource[location=local]{reference.bib} % 参考文献，不要删除
 \begin{document}
 
-%\maketitle
-%\frontmatter
+\maketitle
+\frontmatter
 
-%\input{content/Ch0-preface.tex}
+\input{content/Ch0-preface.tex}
 %
-%\tableofcontents
+\tableofcontents
 %
-%\mainmatter
+\mainmatter
 %
-%\input{content/Ch1-pre-knowledges.tex}
-%\input{content/Ch2-RH-solve-ZC-NLS.tex}
-%\input{content/Ch3-Inverse-space-time-NLS.tex}
-%\include{fix/Ch4-3d-Inverse-NLS-fix}
+\input{content/Ch1-pre-knowledges.tex}
+\input{content/Ch2-RH-solve-ZC-NLS.tex}
+\input{content/Ch3-Inverse-space-time-NLS.tex}
 \input{content/Ch4-3d-Inverse-NLS.tex}
-%\input{content/Ch5-NZC-NLS.tex}
+%\input{fix/Ch4-3d-Inverse-NLS-Gamma.tex}
+\input{content/Ch5-NZC-NLS.tex}
 % Add citation command
 %\nocite{*}
-%\printbibliography[heading=bibintoc, title=\ebibname]
+\printbibliography[heading=bibintoc, title=\ebibname]
 \appendix
 %\input{content/Ch99-Acknowledgment.tex}
 \end{document}

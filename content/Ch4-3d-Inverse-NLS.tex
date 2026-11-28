@@ -732,7 +732,7 @@ Jost 渐近解为 $ J = \phi E^{-1} $, 则有 $J \to I, x \to \pm \infty$. 将�
     %- \left(\sum_{j,k=1}^{N} (\alpha_{j}(-x), \beta_{j}(-x))^{T} (M^{-1})_{jk}^{\dagger}(-x,t) \bar{\gamma}_{k} \right)^{\dagger} A.
     \label{ch4-eq-reverse-x-discrete-spectrum-relation-1}
 \end{equation}
-至此我们终于得到同时涉及 $\mathbb{C}_{\pm}$ 的离散谱向量关系.
+即 $(\alpha, \beta)^{*} A = (\bar{\alpha}, \bar{\beta})$. 至此我们终于得到同时涉及 $\mathbb{C}_{\pm}$ 的离散谱向量关系.
 \subsubsection{单孤子解}
 现在我们考虑 $N = 1$ 情形, 为表示方便我们做如下约定
 \begin{equation}
@@ -823,7 +823,6 @@ Jost 渐近解为 $ J = \phi E^{-1} $, 则有 $J \to I, x \to \pm \infty$. 将�
 \begin{equation}
     \vec{b}_{j0} = \vec{a}_{j0}^{\dagger} A_{1} \implies \bar{v}_{k0} = v_{k0}^{\dagger} M_{0}.
 \end{equation}
-且满足 $\bar{v}_{0} v_{0} = 1+\rho_{0}$.
 \subsection{特征函数对称性与 RH 方法等价性}
 接下来我们证明利用特征函数对称性得到的特征值和特征向量与 RH 方法得到的结果等价, 也即证明下一节中定理的正确性.
 
@@ -898,7 +897,7 @@ Jost 渐近解为 $ J = \phi E^{-1} $, 则有 $J \to I, x \to \pm \infty$. 将�
     \begin{equation}
         v_{j0} = v_{0} = (\vec{a}, 1)^{T}, \quad \bar{v}_{k0} = \bar{v}_{0} = (\vec{b}, 1), \quad \forall j, k \in 1, 2, \dots N
     \end{equation}
-    则满足 $\vec{b} = \rho \vec{a}^{\dagger} A_{1}$, 且 $\bar{v}_{k0} v_{j0} = 1 + \rho_{0}$, 其中 $\rho_{0} = \vec{b} \vec{a}$, 且 $|\rho_{0}| = 1$.
+    则满足 $\vec{b} = \rho \vec{a}^{\dagger} A_{1}$, 其中 $\rho_{0} = \vec{b} \vec{a}$, 且 $|\rho_{0}| = 1$.
 
     进一步当上下半平面各包含一个纯虚特征值时. 必有
     \begin{equation}
@@ -981,7 +980,7 @@ Jost 渐近解为 $ J = \phi E^{-1} $, 则有 $J \to I, x \to \pm \infty$. 将�
     这意味着 $ (\hat{\zeta}, \hat{Y}(t)) $ 满足伴随特征值问题. 因此, 若 $ \zeta_{k} \in \mathbb{C_{+}} $ 为原问题的特征值, 则 $ \hat{\zeta}_{k} = -\zeta_{k} \in \mathbb{C}_{-} $ 亦为伴随散射问题的特征值, 故 $ \hat{v}_{k} = v_{k}^{T} M_{2} $.
 \end{proof}
 \begin{remark}
-    注意逆时间得到的对称关系为 $\hat{\zeta} = -\zeta$, 联系了 $C_{\pm}$ 的特征值, 这是其与逆空间, 逆时空最大的不同.
+    逆时间得到的对称关系为 $\hat{\zeta} = -\zeta$, 联系了 $\mathbb{C}_{\pm}$ 的特征值, 这是其与逆空间, 逆时空最大的不同.
 \end{remark}
 
 \begin{theorem}[逆时空] \label{ch4-thm:inverse-space-time}
@@ -997,7 +996,7 @@ Jost 渐近解为 $ J = \phi E^{-1} $, 则有 $J \to I, x \to \pm \infty$. 将�
     \end{equation}
     则其对应的特征向量满足
     \begin{equation}
-        \vec{b} = \rho_{jk}\vec{a}^{T} A_{2}, \quad \bar{v}_{0} v_{0} = 1+ \rho_{0}
+        \vec{b} = \rho_{jk}\vec{a}^{T} A_{2},
         \label{eq:3-NLS-reverse-x-t-eigenvector-symmetry}
     \end{equation}
     其中 $\rho_{0} = \vec{b} \cdot \vec{a} = \pm 1$ 为常数.

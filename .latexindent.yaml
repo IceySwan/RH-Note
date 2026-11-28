@@ -27,3 +27,6 @@ lookForAlignDelims:
     pmatrix: 0
     tabular: 0
     vmatrix: 0
+noAdditionalIndent:
+  problem: 1
+  question: 1
