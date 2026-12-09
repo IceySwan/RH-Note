@@ -248,3 +248,10 @@ TSWLatexianTemp*
 
 # generated if using elsarticle.cls
 *.spl
+
+## Typst local build and verification output
+/.build/
+
+## Python cache for helper scripts
+__pycache__/
+*.py[cod]
